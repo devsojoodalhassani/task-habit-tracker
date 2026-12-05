@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>متتبع المهام والعادات</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>متتبع المهام والعادات</h1>
+        <p>إدارة مهامك اليومية وعاداتك بسهولة وبساطة</p>
+      </header>
+
+      <section class="card">
+        <h2>إضافة مهمة جديدة</h2>
+        <form id="task-form" class="form-row">
+          <input
+            type="text"
+            id="task-title"
+            class="input-field"
+            placeholder="اكتبي عنوان المهمة..."
+            required
+          />
+          <select id="task-priority" class="select-field">
+            <option value="low">أولوية منخفضة</option>
+            <option value="medium" selected>أولوية متوسطة</option>
+            <option value="high">أولوية عالية</option>
+          </select>
+          <button type="submit" class="btn btn-primary">إضافة</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>المهام</h2>
+          <div class="filters">
+            <button type="button" class="filter-btn active" data-filter="all">
+              الكل
+            </button>
+            <button type="button" class="filter-btn" data-filter="false">
+              قيد التنفيذ
+            </button>
+            <button type="button" class="filter-btn" data-filter="true">
+              مكتملة
+            </button>
+          </div>
+        </div>
+
+        <ul id="tasks-list" class="items-list"></ul>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>العادات اليومية</h2>
+        </div>
+
+        <form id="habit-form" class="form-row">
+          <input
+            type="text"
+            id="habit-title"
+            class="input-field"
+            placeholder="أضيفي عادة جديدة (مثل: قراءة 10 صفحات)..."
+            required
+          />
+          <button type="submit" class="btn btn-primary">إضافة عادة</button>
+        </form>
+
+        <ul id="habits-list" class="items-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
